@@ -1,0 +1,14 @@
+{
+  "elev": "projects/YOUR_PROJECT/assets/elevation",
+  "slope": "projects/YOUR_PROJECT/assets/slope",
+  "tri": "projects/YOUR_PROJECT/assets/terrain_ruggedness",
+  "aspect": "projects/YOUR_PROJECT/assets/aspect",
+  "dtb": "projects/YOUR_PROJECT/assets/depth_to_bedrock",
+  "ph": "projects/YOUR_PROJECT/assets/soil_ph",
+  "cfvo": "projects/YOUR_PROJECT/assets/coarse_fragment_volume",
+  "sand": "projects/YOUR_PROJECT/assets/soil_sand",
+  "silt": "projects/YOUR_PROJECT/assets/soil_silt",
+  "tn": "projects/YOUR_PROJECT/assets/soil_total_nitrogen",
+  "clay": "projects/YOUR_PROJECT/assets/soil_clay",
+  "soc": "projects/YOUR_PROJECT/assets/soil_organic_carbon"
+}

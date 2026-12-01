@@ -1,0 +1,392 @@
+[
+  {
+    "path": "revision_2026/reanalysis_from_raw/22_three_forest_rri_redesign/scripts/gridkit.py",
+    "role": "Input preparation and modelling utilities",
+    "packaging_edit": false,
+    "source_sha256": "5830fc969700e8b1c005c05ec52eaa98840f46410db76ba018cfa38f5b9030ab"
+  },
+  {
+    "path": "revision_2026/reanalysis_from_raw/22_three_forest_rri_redesign/scripts/chelsa_fetch.py",
+    "role": "Input preparation and modelling utilities",
+    "packaging_edit": false,
+    "source_sha256": "ed9400499b575140fcbda3ed2a51dcb701637bf096ce79d94a41bbcc36fbcc9c"
+  },
+  {
+    "path": "revision_2026/reanalysis_from_raw/22_three_forest_rri_redesign/scripts/gee_stacks.py",
+    "role": "Input preparation and modelling utilities",
+    "packaging_edit": true,
+    "source_sha256": "696f542869ccb6da84cb23d104af983808dd3b68e9a60f87af648ae26da6c100"
+  },
+  {
+    "path": "revision_2026/reanalysis_from_raw/22_three_forest_rri_redesign/scripts/build_1k_stacks.py",
+    "role": "Input preparation and modelling utilities",
+    "packaging_edit": false,
+    "source_sha256": "f901ccaa9b14ed0772bea6f8f61f3baad62f2514c510a25a5a95434625fe4f85"
+  },
+  {
+    "path": "revision_2026/reanalysis_from_raw/22_three_forest_rri_redesign/scripts/build_events.py",
+    "role": "Input preparation and modelling utilities",
+    "packaging_edit": false,
+    "source_sha256": "23c5f80d0eaaced653ce7fc2aa8e6aed539aa84b6ee2d7760734aaee95340ee3"
+  },
+  {
+    "path": "revision_2026/reanalysis_from_raw/22_three_forest_rri_redesign/scripts/map_cells.py",
+    "role": "Input preparation and modelling utilities",
+    "packaging_edit": false,
+    "source_sha256": "6c3114914b3bc2cbfe3a40bf2f5e2643342cfaab5ede9d9573ec04c48530decd"
+  },
+  {
+    "path": "revision_2026/reanalysis_from_raw/22_three_forest_rri_redesign/scripts/point_path.py",
+    "role": "Input preparation and modelling utilities",
+    "packaging_edit": false,
+    "source_sha256": "fcf842c80aaf0199b1489facf4d0bded612bd86bf818ddcd862ec0f5573157e1"
+  },
+  {
+    "path": "revision_2026/reanalysis_from_raw/22_three_forest_rri_redesign/scripts/match_controls.py",
+    "role": "Input preparation and modelling utilities",
+    "packaging_edit": false,
+    "source_sha256": "26c2db156a8d62a75b587c659ca2b992d8abba95af256ceaea70fb370e25f99d"
+  },
+  {
+    "path": "revision_2026/reanalysis_from_raw/22_three_forest_rri_redesign/scripts/build_training.py",
+    "role": "Input preparation and modelling utilities",
+    "packaging_edit": false,
+    "source_sha256": "15504ef677ff7d60c8c1f83e0ba37708367da1a40fbba935e10711c8d4737e91"
+  },
+  {
+    "path": "revision_2026/reanalysis_from_raw/22_three_forest_rri_redesign/scripts/fit_models.py",
+    "role": "Input preparation and modelling utilities",
+    "packaging_edit": false,
+    "source_sha256": "1915de872a9004c04fc5751387ec439ca601224f866b8c8ae812026424f524e4"
+  },
+  {
+    "path": "revision_2026/reanalysis_from_raw/22_three_forest_rri_redesign/scripts/run_scenarios.py",
+    "role": "Input preparation and modelling utilities",
+    "packaging_edit": false,
+    "source_sha256": "768357a1a96286c164a875b44c17f08538a39f28ac0ee13383752af0034bd7ad"
+  },
+  {
+    "path": "revision_2026/reanalysis_from_raw/22_three_forest_rri_redesign/scripts/transition_vs_type.py",
+    "role": "Input preparation and modelling utilities",
+    "packaging_edit": false,
+    "source_sha256": "46aab9eb44ed2afc696e1e33a2e1973a88b8de8d10f43bdcc507719e4abb1db2"
+  },
+  {
+    "path": "revision_2026/reanalysis_from_raw/22_three_forest_rri_redesign/scripts/trajectory.py",
+    "role": "Input preparation and modelling utilities",
+    "packaging_edit": false,
+    "source_sha256": "ff06e7e5ae45d3971604ead9feac02cd857a9abaa985e31282eac9b728ee7011"
+  },
+  {
+    "path": "revision_2026/reanalysis_from_raw/22_three_forest_rri_redesign/00_config/run_config.yml",
+    "role": "Design configuration with the final RF implementation and actual validation status clarified",
+    "packaging_edit": true,
+    "source_sha256": "52bacbf83eb8f0ceca68cadeb5ca6de284b2f31621736fea59de1e6a34c25afc"
+  },
+  {
+    "path": "revision_2026/reanalysis_from_raw/23_three_forest_review_followup/run_20261126/scripts/figures_followup.py",
+    "role": "Formal v19 follow-up analysis and supporting figures",
+    "packaging_edit": false,
+    "source_sha256": "485cafd477f9a57f2fbc2c859bfac3b37011b652dc3e4a9030819e2e8accc029"
+  },
+  {
+    "path": "revision_2026/reanalysis_from_raw/23_three_forest_review_followup/run_20261126/scripts/p0_audit_final.py",
+    "role": "Formal v19 follow-up analysis and supporting figures",
+    "packaging_edit": false,
+    "source_sha256": "238b7a45e023ece397b1c4baefe8659aab5e9399761adb8455463f9d16248ec1"
+  },
+  {
+    "path": "revision_2026/reanalysis_from_raw/23_three_forest_review_followup/run_20261126/scripts/p0_build_training.py",
+    "role": "Formal v19 follow-up analysis and supporting figures",
+    "packaging_edit": false,
+    "source_sha256": "2678bcfa36d6185a6875e4955ee4d43420f3ab23b5fe9906b0cf4326dcf2de34"
+  },
+  {
+    "path": "revision_2026/reanalysis_from_raw/23_three_forest_review_followup/run_20261126/scripts/p0_common_support.py",
+    "role": "Formal v19 follow-up analysis and supporting figures",
+    "packaging_edit": false,
+    "source_sha256": "ee8551de58ced40c954377f23b8a0bf47e9f76ba9efc360b6ec457820238d5bc"
+  },
+  {
+    "path": "revision_2026/reanalysis_from_raw/23_three_forest_review_followup/run_20261126/scripts/p0_deliverables.py",
+    "role": "Formal v19 follow-up analysis and supporting figures",
+    "packaging_edit": false,
+    "source_sha256": "6cccb7c5f04c7bd8c3dabb4468266df2f36b13d28194800d5af94fe6abafa112"
+  },
+  {
+    "path": "revision_2026/reanalysis_from_raw/23_three_forest_review_followup/run_20261126/scripts/p0_fit.py",
+    "role": "Formal v19 follow-up analysis and supporting figures",
+    "packaging_edit": false,
+    "source_sha256": "3a237dddecb6a49c01cb4a36084c3be47f6fd9cb4deed64d269aa9c8fccec47e"
+  },
+  {
+    "path": "revision_2026/reanalysis_from_raw/23_three_forest_review_followup/run_20261126/scripts/p0_folds.py",
+    "role": "Formal v19 follow-up analysis and supporting figures",
+    "packaging_edit": false,
+    "source_sha256": "76dfa0866d22e4f08fc1531d576618eff1e9b5f02711f8006e94a825d306c17f"
+  },
+  {
+    "path": "revision_2026/reanalysis_from_raw/23_three_forest_review_followup/run_20261126/scripts/p0_pairs.py",
+    "role": "Formal v19 follow-up analysis and supporting figures",
+    "packaging_edit": false,
+    "source_sha256": "121ef70f961c37c1fc7a8f2929c567d7f84492216f1996071f8d4be7d6845527"
+  },
+  {
+    "path": "revision_2026/reanalysis_from_raw/23_three_forest_review_followup/run_20261126/scripts/p0_rematch.py",
+    "role": "Formal v19 follow-up analysis and supporting figures",
+    "packaging_edit": false,
+    "source_sha256": "005f7099690e8a7c82ffa1d27b234a905e0a2d9939e981036a86e9c2a34a6f4a"
+  },
+  {
+    "path": "revision_2026/reanalysis_from_raw/23_three_forest_review_followup/run_20261126/scripts/p1_validation.py",
+    "role": "Formal v19 follow-up analysis and supporting figures",
+    "packaging_edit": false,
+    "source_sha256": "5fa75437d5534e2b86aa60bd13f7785f92663593308d52af4ca2cf05f0e3d7a9"
+  },
+  {
+    "path": "revision_2026/reanalysis_from_raw/23_three_forest_review_followup/run_20261126/scripts/p1b_extended.py",
+    "role": "Formal v19 follow-up analysis and supporting figures",
+    "packaging_edit": false,
+    "source_sha256": "f00f8fb40d0d3de4ff50df8e7f97f87de64c37b7672836108e414d8e013f73e4"
+  },
+  {
+    "path": "revision_2026/reanalysis_from_raw/23_three_forest_review_followup/run_20261126/scripts/p2_fire_severity.py",
+    "role": "Formal v19 follow-up analysis and supporting figures",
+    "packaging_edit": false,
+    "source_sha256": "1415ff970c70cbdc98221f15f6666fb618f2dc9faa92f60cb949f41d29feb540"
+  },
+  {
+    "path": "revision_2026/reanalysis_from_raw/23_three_forest_review_followup/run_20261126/scripts/p2b_dnbr_gee.py",
+    "role": "Formal v19 follow-up analysis and supporting figures",
+    "packaging_edit": true,
+    "source_sha256": "7d3493b8ed97d34f3a65d5ab88c34e581b6ef45f3fef6df914cda883664b1b5f"
+  },
+  {
+    "path": "revision_2026/reanalysis_from_raw/23_three_forest_review_followup/run_20261126/scripts/p2c_severity.py",
+    "role": "Formal v19 follow-up analysis and supporting figures",
+    "packaging_edit": false,
+    "source_sha256": "d55482718ec4d20b7ba6e3fc19791ab6ac82e8b3948bc1ad82d03568319dd420"
+  },
+  {
+    "path": "revision_2026/reanalysis_from_raw/23_three_forest_review_followup/run_20261126/scripts/p3_climate.py",
+    "role": "Formal v19 follow-up analysis and supporting figures",
+    "packaging_edit": false,
+    "source_sha256": "2192c7f39be4a7b1d512cfb59c01ab70d3581a2d143cc5a11b0a6d0c0b1e4a3e"
+  },
+  {
+    "path": "revision_2026/reanalysis_from_raw/23_three_forest_review_followup/run_20261126/scripts/p4_evi_gee.py",
+    "role": "Formal v19 follow-up analysis and supporting figures",
+    "packaging_edit": true,
+    "source_sha256": "071702acbd305d3991df6d5caddd811749921617d78da5d2f414727d10516737"
+  },
+  {
+    "path": "revision_2026/reanalysis_from_raw/23_three_forest_review_followup/run_20261126/scripts/p4b_agreement.py",
+    "role": "Formal v19 follow-up analysis and supporting figures",
+    "packaging_edit": false,
+    "source_sha256": "5c6004994b4c00ca1e7dc07686c3050a062bcdb59c1a50029b78577f6d196643"
+  },
+  {
+    "path": "revision_2026/reanalysis_from_raw/23_three_forest_review_followup/run_20261126/scripts/p5_uncertainty.py",
+    "role": "Formal v19 follow-up analysis and supporting figures",
+    "packaging_edit": false,
+    "source_sha256": "f8bf077b9be75dd9c5df5bd2c647c6f39751f17a16efac2491435efe957bafb5"
+  },
+  {
+    "path": "revision_2026/reanalysis_from_raw/23_three_forest_review_followup/run_20261126/scripts/p6_shap.py",
+    "role": "Formal v19 follow-up analysis and supporting figures",
+    "packaging_edit": false,
+    "source_sha256": "6236f2b3be64b2fa606d2fbc9ea6580575bd25a2276cd7ccc4cfb44637f7106e"
+  },
+  {
+    "path": "revision_2026/reanalysis_from_raw/23_three_forest_review_followup/run_20261126/scripts/p6b_shap_figures.py",
+    "role": "Formal v19 follow-up analysis and supporting figures",
+    "packaging_edit": false,
+    "source_sha256": "43260ad85c85e4b48069d72e4a4d5fa845c6b951a7a7be07ccaa5952e5d6998b"
+  },
+  {
+    "path": "revision_2026/reanalysis_from_raw/24_expanded_fire_events/rebuild_events.py",
+    "role": "Expanded-event inventory and ancillary model checks, not formal projection fitting",
+    "packaging_edit": false,
+    "source_sha256": "bea8c44663867d17ef5f2b68ab59789245a25245bec775d0b71ce9bf8429bfac"
+  },
+  {
+    "path": "revision_2026/reanalysis_from_raw/24_expanded_fire_events/match_and_prepare.py",
+    "role": "Expanded-event inventory and ancillary model checks, not formal projection fitting",
+    "packaging_edit": false,
+    "source_sha256": "2d22b40eabb6ea4baec96a891a78aa1032ff63f1ced24a2c5e164b68916a2e1c"
+  },
+  {
+    "path": "revision_2026/reanalysis_from_raw/24_expanded_fire_events/validate_models.py",
+    "role": "Expanded-event inventory and ancillary model checks, not formal projection fitting",
+    "packaging_edit": false,
+    "source_sha256": "024125cbfce4e246e2b52fd31b61b125ddd0b6bf3c2412455647a31282be85dd"
+  },
+  {
+    "path": "revision_2026/reanalysis_from_raw/24_expanded_fire_events/scenario_and_support.py",
+    "role": "Expanded-event inventory and ancillary model checks, not formal projection fitting",
+    "packaging_edit": false,
+    "source_sha256": "eda66fb823f5083670e2655b8fec4075de80f5aec65bd320acc9494766d14cc3"
+  },
+  {
+    "path": "revision_2026/reanalysis_from_raw/24_expanded_fire_events/audit_outputs.py",
+    "role": "Expanded-event inventory and ancillary model checks, not formal projection fitting",
+    "packaging_edit": false,
+    "source_sha256": "6d8d865dffccf2abcb0bd0edb9c6c8b9560f0c6a579be88a3b71d00c4be70b88"
+  },
+  {
+    "path": "revision_2026/reanalysis_from_raw/24_expanded_fire_events/power_weather.py",
+    "role": "Expanded-event annual weather sensitivity, ancillary",
+    "packaging_edit": false,
+    "source_sha256": "d13405c1cd3425ee2411e25e8e8ab6c14b1a3512c135b55d895a8f74a36dad4a"
+  },
+  {
+    "path": "revision_2026/reanalysis_from_raw/24_expanded_fire_events/validate_weather.py",
+    "role": "Expanded-event annual weather sensitivity, ancillary",
+    "packaging_edit": false,
+    "source_sha256": "c7c89c3819bd52fa5ced95599c60d80f768b725e16f7104b2461a351355d7f05"
+  },
+  {
+    "path": "revision_2026/v9_work/regional_rri_v9.py",
+    "role": "Formal fixed-grid aggregation and burned-strata map",
+    "packaging_edit": true,
+    "source_sha256": "f4cf5d0b2547faf0e58a8eccf7be62dcdac380412318dc2476e9eb62fc4164d8"
+  },
+  {
+    "path": "revision_2026/v9_work/regional/burn_history_rri.py",
+    "role": "Formal fixed-grid aggregation and burned-strata map",
+    "packaging_edit": false,
+    "source_sha256": "0847391e1523d8d5b08d116533464a51afacc16fa79d4a300e34689866e5c218"
+  },
+  {
+    "path": "revision_2026/v9_work/regional/burn_history_decline_geography.py",
+    "role": "Formal fixed-grid aggregation and burned-strata map",
+    "packaging_edit": false,
+    "source_sha256": "09fa177d8221b393312fbd8409b3fbe94c1d45262af2053e81603f5aa5b8a3c8"
+  },
+  {
+    "path": "revision_2026/v9_work/regional/plot_burn_history_geography.py",
+    "role": "Formal fixed-grid aggregation and burned-strata map",
+    "packaging_edit": true,
+    "source_sha256": "c6ab4d56e1578be1993c77debd0f5840411708712e82988641af3e95576be4f5"
+  },
+  {
+    "path": "revision_2026/v10_work/compute_revision_stats.py",
+    "role": "Formal tables and earlier figure components retained in v19",
+    "packaging_edit": false,
+    "source_sha256": "fbdbe5d637a79a62f7e058a31bffaaaeb81ca1c5c4c7d4fc79e7cfc4148228e0"
+  },
+  {
+    "path": "revision_2026/v10_work/maps_and_diagrams.py",
+    "role": "Formal tables and earlier figure components retained in v19",
+    "packaging_edit": true,
+    "source_sha256": "1fd0230c5b1dcdcb118faaba65dbd0349576130db66ec4423d550afe02c0b2b0"
+  },
+  {
+    "path": "revision_2026/v10_work/rri_statistics_figures.R",
+    "role": "Formal tables and earlier figure components retained in v19",
+    "packaging_edit": true,
+    "source_sha256": "dded46ff306f7626b1c1729ec20fb925a42828d0ec2ac01507359f986e6c3430"
+  },
+  {
+    "path": "revision_2026/deliverables_v10/source_data/v11_summarize.py",
+    "role": "Manuscript figure and table inputs",
+    "packaging_edit": false,
+    "source_sha256": "525880a11a4c3c0fa010825992470872b4a679b62281f0f1f06f28ad8a340172"
+  },
+  {
+    "path": "revision_2026/deliverables_v10/source_data/v13_diagnostics.py",
+    "role": "Manuscript figure and table inputs",
+    "packaging_edit": false,
+    "source_sha256": "f4735b5069d177e37e7f702c2d8f3670f276aaa0a3c64e5f71b3a4d052ea03b2"
+  },
+  {
+    "path": "revision_2026/deliverables_v10/source_data/v14_regional_npp.py",
+    "role": "Manuscript figure and table inputs",
+    "packaging_edit": false,
+    "source_sha256": "3a1ad4465cf2ec1be3b38005481d81e2dc9b4f8a32cda145a33e67509d0bce81"
+  },
+  {
+    "path": "revision_2026/deliverables_v10/source_data/v16_map_inputs.py",
+    "role": "Manuscript figure and table inputs",
+    "packaging_edit": false,
+    "source_sha256": "b2ed9307461bb4718ad970b31632d78f9bc8434c448ad2d60c05715c726ef45e"
+  },
+  {
+    "path": "revision_2026/deliverables_v10/source_data/v17_map_inputs.py",
+    "role": "Manuscript figure and table inputs",
+    "packaging_edit": false,
+    "source_sha256": "9ea5308fd42b52428d6a063abbbe6c372eb5a8742cdc98b3acf2d4049b3121de"
+  },
+  {
+    "path": "revision_2026/deliverables_v10/figures/Figure 2 expanded fire events.py",
+    "role": "Final figures or source panels reused in final figures",
+    "packaging_edit": true,
+    "source_sha256": "62e5387ed6901d680ec93bc807d9e204ab41fa2d5fa9d3a9c60bec80d80a2a54"
+  },
+  {
+    "path": "revision_2026/deliverables_v10/figures/draw_v15_geography.py",
+    "role": "Final figures or source panels reused in final figures",
+    "packaging_edit": true,
+    "source_sha256": "886c17410ddbbe5d82981fa9547e4456097ee4f0849a561bc08d4cc8e01c7eef"
+  },
+  {
+    "path": "revision_2026/deliverables_v10/figures/draw_v15_statistics.R",
+    "role": "Final figures or source panels reused in final figures",
+    "packaging_edit": false,
+    "source_sha256": "1719da5a35890ba05e8e1d3cc9ad47c3084f09dd7237d6b4b4126d5dbe7bde4b"
+  },
+  {
+    "path": "revision_2026/deliverables_v10/figures/draw_v16_maps.py",
+    "role": "Final figures or source panels reused in final figures",
+    "packaging_edit": true,
+    "source_sha256": "dfa8261b2309291563fc6d2c8507ecdfbc2810408391322f79cfb6395a9671bd"
+  },
+  {
+    "path": "revision_2026/deliverables_v10/figures/draw_v16_statistics.R",
+    "role": "Final figures or source panels reused in final figures",
+    "packaging_edit": false,
+    "source_sha256": "f078ab447c3c9a289203d7131a55d317aab5d68d98c074a62a51e05346f26abf"
+  },
+  {
+    "path": "revision_2026/deliverables_v10/figures/draw_v17_supplement.py",
+    "role": "Final figures or source panels reused in final figures",
+    "packaging_edit": true,
+    "source_sha256": "ae77f4c8777fe1177519f2f55ea93de88bafa0d6f2971947ebc662f04a383c13"
+  },
+  {
+    "path": "revision_2026/deliverables_v10/figures/draw_v18_statistics.R",
+    "role": "Final figures or source panels reused in final figures",
+    "packaging_edit": true,
+    "source_sha256": "d6ed33e065a1bf19560606320fe8d2a4c883d1ebd3be6538f0211684af133562"
+  },
+  {
+    "path": "history/revision_work/npp_validation/gee_uniform_grid_MOD17_NPP_2014_2017.js",
+    "role": "Archived MOD17 cross-product or flux-site validation",
+    "packaging_edit": true,
+    "source_sha256": "5a07cb74cc7f206b7dd499df1370190cc0970c2cd184adeb3681b1f3b48d8e41"
+  },
+  {
+    "path": "history/revision_work/npp_validation/validate_uniform_gee_mod17_against_copernicus.py",
+    "role": "Archived MOD17 cross-product or flux-site validation",
+    "packaging_edit": false,
+    "source_sha256": "c249d0a0c2c35c495d4156b3584c0f458d4610d5fe0a5eb5cc4057a4067af1f7"
+  },
+  {
+    "path": "history/revision_work/copernicus_npp_download/download_copernicus_npp_api.py",
+    "role": "Archived MOD17 cross-product or flux-site validation",
+    "packaging_edit": false,
+    "source_sha256": "1a7d5505668bddc97e35038646a694ab4499e9839dbb32f1dfbde83413fb25cf"
+  },
+  {
+    "path": "history/revision_work/gpp_validation/gee_extract_mod17_gpp_for_downloaded_sites.js",
+    "role": "Archived MOD17 cross-product or flux-site validation",
+    "packaging_edit": true,
+    "source_sha256": "07f418486c4718f0cf1bda5630abaee7d5804eae48f19b41b670017bf4fdfea7"
+  },
+  {
+    "path": "history/revision_work/gpp_validation/validate_mod17_against_tower_gpp.py",
+    "role": "Archived MOD17 cross-product or flux-site validation",
+    "packaging_edit": false,
+    "source_sha256": "0487c14537adade85d6dde6caf9039cdacabfc457d2dbf915e3cb9ef7049dd3b"
+  }
+]

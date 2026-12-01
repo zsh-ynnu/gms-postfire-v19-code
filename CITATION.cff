@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: If you use this software, please cite this repository and the associated article when published.
+title: Post-fire productivity recovery in the Greater Mekong Subregion
+version: manuscript-v19
+type: software
+authors:
+  - family-names: Zhang
+    given-names: Shaohua
+  - family-names: Zeng
+    given-names: Wenxia
+  - family-names: Yang
+    given-names: Kun
+  - family-names: Liu
+    given-names: Jing
+  - family-names: Yang
+    given-names: Xiaofang
+  - family-names: Bi
+    given-names: Changyou
+  - family-names: Ma
+    given-names: Yan

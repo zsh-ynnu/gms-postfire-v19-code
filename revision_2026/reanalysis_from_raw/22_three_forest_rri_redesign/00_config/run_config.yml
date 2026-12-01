@@ -1,0 +1,129 @@
+# Three-forest post-fire NPP recovery across the GMS: fixed run configuration
+# Every decision below is frozen before any SSP output is inspected.
+run:
+  run_id: run_20261126
+  root: revision_2026/reanalysis_from_raw/22_three_forest_rri_redesign
+  created: "2026-11-26"
+  project_crs: "EPSG:4326"
+
+data_versions:
+  npp: "MODIS/061/MOD17A3HGF (2001-2022, DN x 0.0001 kg C m-2 yr-1)"
+  burned_area: "MODIS/061/MCD64A1 (monthly BurnDate, 2001-2022)"
+  land_cover: "MODIS/061/MCD12Q1 LC_Type1 (IGBP, 2001-2022)"
+  climate_baseline: "CHELSA v2.1 bio1-bio11,bio12-bio19 1981-2010"
+  climate_future_2060: "CHELSA v2.1 CMIP6 2041-2070, 5 GCMs x 3 SSPs"
+  climate_future_2100: "CHELSA v2.1 CMIP6 2071-2100, 5 GCMs x 3 SSPs"
+  boundary: "history/data/data/GMS/MKarea.shp (EPSG:4326)"
+  early_roster: "history/supppdata/2003-2007 queue final points point_0307(1).xls (24,003 candidates = 3 x 8,001)"
+  late_roster: "history/supppdata/pointt1317 - copy(1).xlsx (12,052 candidates)"
+  country: "FAO/GAUL/2015/level0 ADM0_CODE rasterised to the 500 m grid"
+
+forest_types:
+  DBF: 4
+  EBF: 2
+  MF: 5
+  note: "IGBP LC_Type1 of the year before the fire (Y-1); three types are pooled in the main model"
+
+fire_year_rules:
+  early_cohort: "MCD64A1 annual BurnDate in 2003-2007; exactly one burned year required"
+  late_cohort: "author VIIRS active-fire date year, confirmed by MCD64A1 BurnDate in the same year"
+  unresolved: "no burn evidence, several candidate years, or the main event cannot be identified"
+  repeat_fire: "any BurnDate > 0 in Y+1..Y+5 excludes the pixel from the main recovery sample"
+  npp_window: [Y-1, Y+1, Y+2, Y+3, Y+4, Y+5]
+  reference_year: Y-1
+  denominator: Y-1
+
+grids:
+  grid_1km:
+    source: "CHELSA 30 arc-second baseline lattice"
+    crs: "EPSG:4326"
+    transform: [0.0083333333, 0.0, 91.99986002315, 0.0, -0.0083333333, 28.999860635150007]
+    width: 2160
+    height: 2880
+  grid_500m:
+    source: "MOD17 native-scale MODIS lattice on a geographic 500 m grid"
+    crs: "EPSG:4326"
+    transform: [0.0044915764, 0.0, 92.1710182657, 0.0, -0.0044915764, 29.2537023909]
+    width: 3852
+    height: 5263
+  aggregation: "area-weighted (spherical) overlap of 500 m cells with 1 km cells; categories by area share, never averaged as numbers"
+
+sample_thresholds:
+  default:
+    forest_ge_1_5_min_share: 0.80
+    target_type_min_share_of_forest: 0.80
+    burn_min_share_of_three_types: 0.75
+    npp_valid_min_share: 0.90
+  sensitivity:
+    target_type_share: [0.70, 0.90]
+    burn_share: [0.50, 0.90]
+  control:
+    forest_share: 0.80
+    target_type_share: 0.80
+    unburned_window: [Y-2, Y+5]
+    distance_km: [1, 20]
+    elevation_m: 200
+    slope_deg: 5
+    pre_npp_rel: 0.20
+    match_npp_year: [Y-2, Y-3]
+    max_controls_per_event: 5
+    weight_per_event: 1.0
+
+features:
+  climate: [bio1, bio2, bio4, bio5, bio6, bio7, bio8, bio9, bio10, bio11,
+            bio12, bio13, bio14, bio15, bio16, bio17, bio18, bio19]
+  static: [elev, slope, tri, aspect, dtb, ph, cfvo, sand, silt, tn, clay, soc]
+  dynamic: [age, fire_status]
+  excluded:
+    MK_NPP0206: "may contain the label year"
+    nbr_dnbr: "uses information from the whole recovery window"
+    ndvi: "time window not reconstructable per event for every year"
+    fire_freq: "deferred; must stop at Y-1 if used"
+  forest_type_as_predictor: false
+  main_model_columns: "18 climate + 12 static (+ age and fire_status in the post-fire model)"
+
+models:
+  implementation: "scikit-learn RandomForestRegressor (final v19); see follow-up p0_fit.py"
+  trees: 500
+  seed: 20261126
+  min_node_size: 5
+  mtry: "all predictors (max_features = 1.0)"
+  weights: "event weight = 1/(number of years x number of controls) so no event is multiplied"
+  pre_fire_model: "label NPP(Y-1); predictors = climate + static; no fire information"
+  post_fire_model: "label NPP(Y+1..Y+5) in long format; predictors = climate + static + age + fire_status"
+  forest_type_variant: "one-hot forest type added; adopted only if the pre-registered criteria in section 5.7 are met"
+
+cross_validation:
+  block_size_deg: 1
+  folds: 5
+  seed: 20261126
+  grouping: "whole fire event, shared controls, and every duplicate observation of the same native pixel stay in one fold"
+  late_validation: "Early-to-late independent validation was not run; see the reported held-fire-year and spatial folds."
+
+scenarios:
+  baseline: {period: "1981-2010", source: "CHELSA v2.1 1981-2010"}
+  "2060": {period: "2041-2070", ssps: [ssp126, ssp370, ssp585]}
+  "2100": {period: "2071-2100", ssps: [ssp126, ssp370, ssp585]}
+  gcms: [GFDL-ESM4, IPSL-CM6A-LR, MPI-ESM1-2-HR, MRI-ESM2-0, UKESM1-0-LL]
+  ensemble: "equal-weight mean of the five GCMs per variable, then run the locked model"
+  single_gcm_runs: "2 periods x 3 SSPs x 5 GCMs = 30 runs of the same locked model"
+  denominator: "each run uses its own predicted Y-1 NPP"
+
+estimands:
+  rri_year: "100 * NPP_pred(Y+k) / NPP_pred(Y-1)"
+  rri_5yr: "mean of the five annual RRI values"
+  delta_rri: "RRI(w,5yr) - RRI(baseline,5yr), percentage points"
+  net_effect: "(RRI_burn(w) - RRI_burn(base)) - (I_control(w) - I_control(base))"
+  period_contrast: "2100 minus 2060 within the same SSP"
+  area_classes_pp: [-2.0, -0.5, 0.5]
+
+uncertainty:
+  spatial_bootstrap_reps: 2000
+  bootstrap_unit: "1 degree spatial block"
+  novelty: "standardised climate distance to the training sample; bound set by the 95th percentile of cross-block nearest distances in the historical sample"
+
+outputs:
+  tables: tables/
+  figures: figures/
+  rasters: rasters/
+  report: 09_report/RUN_SUMMARY.md

@@ -1,0 +1,15 @@
+earthengine-api
+geopandas
+joblib
+matplotlib
+numpy
+pandas
+pyarrow
+pymupdf
+rasterio
+requests
+scikit-learn
+scipy
+shap
+shapely
+xgboost
